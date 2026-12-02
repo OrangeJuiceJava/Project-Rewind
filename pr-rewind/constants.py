@@ -2,6 +2,7 @@
 GLED = 16
 YLED = 20
 RLED = 21
+WLED = 5
 
 #ADC Pin allocations
 ADC_SCL = 3

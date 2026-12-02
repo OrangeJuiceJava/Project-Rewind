@@ -50,9 +50,9 @@ class LevelReader:
 
         row = []
         for i, cell in enumerate(cells):
-            if cell not in ('0', '1'):
+            if cell not in ('0', '1', '2'):
                 raise ValueError(f"{self.filename}: row {row_number}, column {i + 1} "
-                                 f"has '{cell}' (only 0 or 1 allowed)")
+                                 f"has '{cell}' (only 0, 1, or 2 allowed)")
             row.append(int(cell))
         return row
 

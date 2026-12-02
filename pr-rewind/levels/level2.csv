@@ -1,0 +1,4 @@
+# Row 1 (top LCD row): 1 = note, 0 = empty
+0000111101010000000002
+# Row 2 (bottom LCD row)
+0000000010101111002000
