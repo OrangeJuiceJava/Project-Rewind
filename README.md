@@ -24,17 +24,17 @@ Here, the Adafruit ADS 1115 is labeled as "ADC"
 
 1. Clone the repo
 2. Create a python virtual environment
-3. 
+
     ```python -m venv env```
 4. Start the virtual environment and download requirements
-5. 
+
     ```source path/to/env/bin/activate```
     
     In Project-Rewind/pr-rewind/
    
     ```pip install -r requirements.txt```
 6. Execute the package
-7. 
+
     ```python -m pr-rewind```
     
     You can select a level with the ```-l ``` and ```level``` flag
