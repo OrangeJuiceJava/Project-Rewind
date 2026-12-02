@@ -2,7 +2,7 @@
 
 Project Rewind is a physical, Raspberry Pi 5 rhythm game project by Ellis Nguyen and Noah Ojerio.
 
-![Circuit Diagram](img/pr-rewind.JPG)
+![Title Photo](img/pr-rewind.JPG)
 
 ## Circuit
 
