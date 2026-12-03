@@ -1,3 +1,7 @@
+#   Originally authored by newbiely.com. Modified heavily by Ellis Nguyen
+#   12/2/26
+#   Monitors the movement of the Joystick and returns it
+
 import time
 import adafruit_ads1x15.ads1115 as ADS
 from adafruit_ads1x15.analog_in import AnalogIn
@@ -20,7 +24,7 @@ class Joystick(Thread):
     def run(self):
         self.char_move()
 
-    def monitor(self):
+    def monitor(self):          #   This method was purely for testing. Printed out the values of the joystick.
         try:
             while True:
 

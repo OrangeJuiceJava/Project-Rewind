@@ -1,3 +1,8 @@
+#   Authored by Ellis Nguyen
+#   12/2/26
+#   Yeah, I mean it keeps track of constants.
+
+
 # GPIO Pin allocations
 GLED = 16
 YLED = 20

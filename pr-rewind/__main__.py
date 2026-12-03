@@ -1,3 +1,8 @@
+#   Authored by Ellis Nguyen
+#   12/2/26
+#   Parses the arugment information and runs the game
+
+
 import time
 from . import joystick
 from . import lcdDisplay as lcd
