@@ -238,7 +238,7 @@ def game_over():                        #   when all lives are lost this is call
     lcd.lcd_message(2,"                ")
     time.sleep(0.2)
     lcd.lcd_message(1,"GAME OVER")
-    lcd.lcd_message(2,"FUCK YOU")
+    lcd.lcd_message(2,"          ")
 
 def stop():                             #   Closes all GPIO pins and turns the scrolling off.
     global is_running
